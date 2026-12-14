@@ -1,0 +1,24 @@
+PROJECT WORKFLOW
+
+1. Start the GUI.
+2. Select Normal, Unbalance, Misalignment or Bearing Fault.
+3. Enter RPM, amplitude, duration, sampling rate and noise level.
+4. Generate the simulated vibration signal.
+5. View the time-domain waveform.
+6. Calculate FFT.
+7. View the frequency spectrum.
+8. Display RMS, peak, mean and standard deviation.
+9. Display dominant frequency components.
+10. Export the generated signal as CSV.
+
+CURRENT SCOPE
+- Software simulation
+- No ML
+- No hardware sensor required
+- No real-time industrial diagnosis
+
+FUTURE SCOPE
+- Accelerometer/DAQ integration
+- Real vibration datasets
+- Advanced frequency analysis
+- Machine-learning fault classification
